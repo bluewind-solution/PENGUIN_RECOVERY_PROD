@@ -9,6 +9,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_Setup_1.0.0.exe"><strong>Download for Windows (.exe)</strong></a><br>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_macOS_Intel_1.0.0.dmg"><strong>Download for Mac, Intel (.dmg)</strong></a><br>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_macOS_AppleSilicon_1.0.0.dmg"><strong>Download for Mac, Apple silicon (.dmg)</strong></a>
+</p>
+
+<p align="center">- or -</p>
+
+<p align="center">
   <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest"><strong>Download the latest version</strong></a>
 </p>
 
@@ -22,26 +30,17 @@ It is made by [Bluewind Solution Co., Ltd.](https://www.bluewindsolution.com) an
 
 ## Downloads
 
-Open the [Releases page](https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest) and download the file for your computer from the **Assets** list.
+Use the links at the top, or the [Releases page](https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest).
 
-| Your computer | Download | Needs |
-|---|---|---|
-| **Windows** 10 or 11, 64-bit | `PenguinRecover_Setup_1.0.0.exe` | .NET 10 Desktop Runtime (setup helps you get it) |
-| **Mac with Apple silicon** (M1, M2, M3 and newer) | `PenguinRecover_1.0.0_macOS_AppleSilicon.zip` | macOS 13 Ventura or newer |
-| **Mac with an Intel processor** | `PenguinRecover_1.0.0_macOS_Intel.zip` | macOS 13 Ventura or newer |
+| Your computer | File |
+|---|---|
+| **Windows** 10 or 11, 64-bit | `PenguinRecover_Setup_1.0.0.exe` |
+| **Mac, Apple silicon** (M1 and newer) | `PenguinRecover_macOS_AppleSilicon_1.0.0.dmg` |
+| **Mac, Intel** | `PenguinRecover_macOS_Intel_1.0.0.dmg` |
 
-All three versions look the same and work the same way. Each release lists a SHA-256 checksum for every file so you can check your download (see [Check your download](#check-your-download)).
+Not sure which Mac you have? Click the Apple menu, then **About This Mac**. "Chip: Apple M..." means Apple silicon. "Processor: Intel" means Intel.
 
 **Important: install on a different drive than the one you want to recover from.** Installing or saving anything to the drive that lost files can overwrite the deleted data for good.
-
-### Which Mac do I have?
-
-Click the Apple menu, then **About This Mac**.
-
-- **Chip: Apple M1, M2, M3** (or newer) means Apple silicon. Download the Apple silicon version.
-- **Processor: Intel** means an Intel Mac. Download the Intel version.
-
-The Intel version also runs on Apple silicon through Rosetta, but the Apple silicon version is the better choice there.
 
 ## Install on Windows
 
@@ -55,10 +54,10 @@ The Intel version also runs on Apple silicon through Rosetta, but the Apple sili
 
 ## Install on Mac
 
-No extra software is needed. The Mac versions already include everything they need.
+No extra software is needed. The Mac versions already include everything they need. Requires macOS 13 Ventura or newer.
 
-1. Download the zip for your Mac and double-click it to unpack it. You get `Penguin Recover (Apple silicon).app` or `Penguin Recover (Intel).app`.
-2. Drag the app into your **Applications** folder.
+1. Download the `.dmg` for your Mac and double-click it to open it.
+2. Drag **Penguin Recover** into the **Applications** folder.
 3. **First start:** the app is not notarized by Apple yet, so macOS blocks a normal double-click. Right-click (or Control-click) the app, choose **Open**, then click **Open** again in the window that appears. You only need to do this once.
 4. On macOS 15 (Sequoia) and newer, the **Open** button may not appear. In that case, try to open the app once, then go to **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to Penguin Recover and confirm.
 5. To remove it later, drag the app from Applications to the Trash.
@@ -72,10 +71,10 @@ Reading a disk directly needs administrator permission on a Mac.
 3. You can also start the app from Terminal with `sudo`:
 
 ```bash
-sudo "/Applications/Penguin Recover (Apple silicon).app/Contents/MacOS/PENGUIN_RECOVER_OSX"
+sudo "/Applications/Penguin Recover.app/Contents/MacOS/PENGUIN_RECOVER_OSX"
 ```
 
-Use `Penguin Recover (Intel).app` in the path for the Intel version. Trash mode works without administrator permission.
+Trash mode works without administrator permission.
 
 ## Check your download
 
@@ -90,7 +89,7 @@ Get-FileHash .\PenguinRecover_Setup_1.0.0.exe -Algorithm SHA256
 Mac (Terminal):
 
 ```bash
-shasum -a 256 PenguinRecover_1.0.0_macOS_AppleSilicon.zip
+shasum -a 256 PenguinRecover_macOS_AppleSilicon_1.0.0.dmg
 ```
 
 If the result matches the checksum in the release notes, the file is the original.
