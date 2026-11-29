@@ -17,7 +17,7 @@
 <p align="center">- or -</p>
 
 <p align="center">
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest"><strong>Download the latest version</strong></a>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest"><strong>Check the latest version</strong></a>
 </p>
 
 ---
