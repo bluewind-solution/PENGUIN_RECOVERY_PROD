@@ -76,24 +76,6 @@ sudo "/Applications/Penguin Recover.app/Contents/MacOS/PENGUIN_RECOVER_OSX"
 
 Trash mode works without administrator permission.
 
-## Check your download
-
-Each release lists the SHA-256 checksum of every file. To see the checksum of your file:
-
-Windows (PowerShell):
-
-```powershell
-Get-FileHash .\PenguinRecover_Setup_1.0.0.exe -Algorithm SHA256
-```
-
-Mac (Terminal):
-
-```bash
-shasum -a 256 PenguinRecover_macOS_AppleSilicon_1.0.0.dmg
-```
-
-If the result matches the checksum in the release notes, the file is the original.
-
 ## How to recover files
 
 1. **Pick the source disk.** Every disk with a file system is listed with its name, size and used space.
