@@ -48,7 +48,7 @@ Not sure which Mac you have? Click the Apple menu, then **About This Mac**. "Chi
 2. Follow the setup. Penguin Recover is installed to `C:\Program Files\Penguin Recover`, and shortcuts are added to the Start Menu and the Desktop.
 3. To remove it later, open **Settings > Apps > Installed apps**, find Penguin Recover and choose **Uninstall**.
 
-**.NET 10 Desktop Runtime.** Most PCs do not have it yet. If it is missing, the setup tells you and offers a download link. Install the runtime, then run the setup again. Direct link: [Download .NET 10 Desktop Runtime](https://aka.ms/dotnet/10.0/windowsdesktop-runtime-win-x64.exe) (about 60 MB, from Microsoft).
+**No extra software is needed.** The setup already includes the .NET 10 runtime, so there is nothing else to install.
 
 **"Windows protected your PC" warning.** The installer is not code-signed yet, so Windows SmartScreen may show a blue window with "Unknown publisher". This is expected for unsigned software. Click **More info**, then **Run anyway**.
 
