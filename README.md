@@ -58,9 +58,8 @@ No extra software is needed. The Mac versions already include everything they ne
 
 1. Download the `.dmg` for your Mac and double-click it to open it.
 2. Drag **Penguin Recovery** into the **Applications** folder.
-3. **First start:** the app is not notarized by Apple yet, so macOS blocks a normal double-click. Right-click (or Control-click) the app, choose **Open**, then click **Open** again in the window that appears. You only need to do this once.
-4. On macOS 15 (Sequoia) and newer, the **Open** button may not appear. In that case, try to open the app once, then go to **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to Penguin Recovery and confirm.
-5. To remove it later, drag the app from Applications to the Trash.
+3. **First start:** macOS may ask you to confirm that the app was downloaded from the Internet. Click **Open**.
+4. To remove it later, drag the app from Applications to the Trash.
 
 ### Permissions on Mac
 
