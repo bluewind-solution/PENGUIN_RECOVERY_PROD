@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecovery_Setup_1.0.0.exe"><strong>Download for Windows (.exe)</strong></a><br>
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecover_macOS_Intel_1.0.0.dmg"><strong>Download for Mac, Intel (.dmg)</strong></a><br>
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecover_macOS_AppleSilicon_1.0.0.dmg"><strong>Download for Mac, Apple silicon (.dmg)</strong></a>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecovery_macOS_Intel_1.0.0.dmg"><strong>Download for Mac, Intel (.dmg)</strong></a><br>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecovery_macOS_AppleSilicon_1.0.0.dmg"><strong>Download for Mac, Apple silicon (.dmg)</strong></a>
 </p>
 
 <p align="center">- or -</p>
@@ -35,8 +35,8 @@ Use the links at the top, or the [Releases page](https://github.com/bluewind-sol
 | Your computer | File |
 |---|---|
 | **Windows** 10 or 11, 64-bit | `PenguinRecovery_Setup_1.0.0.exe` |
-| **Mac, Apple silicon** (M1 and newer) | `PenguinRecover_macOS_AppleSilicon_1.0.0.dmg` |
-| **Mac, Intel** | `PenguinRecover_macOS_Intel_1.0.0.dmg` |
+| **Mac, Apple silicon** (M1 and newer) | `PenguinRecovery_macOS_AppleSilicon_1.0.0.dmg` |
+| **Mac, Intel** | `PenguinRecovery_macOS_Intel_1.0.0.dmg` |
 
 Not sure which Mac you have? Click the Apple menu, then **About This Mac**. "Chip: Apple M..." means Apple silicon. "Processor: Intel" means Intel.
 
