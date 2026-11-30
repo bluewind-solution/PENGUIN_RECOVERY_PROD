@@ -1,40 +1,40 @@
 <p align="center">
-  <img src="icon.png" alt="Penguin Recover" width="128" height="128">
+  <img src="icon.png" alt="Penguin Recovery" width="128" height="128">
 </p>
 
-<h1 align="center">Penguin Recover</h1>
+<h1 align="center">Penguin Recovery</h1>
 
 <p align="center">
   Free file recovery for Windows and Mac. Bring back deleted files from hard drives, SSDs, USB drives and memory cards.
 </p>
 
 <p align="center">
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_Setup_1.0.0.exe"><strong>Download for Windows (.exe)</strong></a><br>
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_macOS_Intel_1.0.0.dmg"><strong>Download for Mac, Intel (.dmg)</strong></a><br>
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/download/v1.0.0/PenguinRecover_macOS_AppleSilicon_1.0.0.dmg"><strong>Download for Mac, Apple silicon (.dmg)</strong></a>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecovery_Setup_1.0.0.exe"><strong>Download for Windows (.exe)</strong></a><br>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecover_macOS_Intel_1.0.0.dmg"><strong>Download for Mac, Intel (.dmg)</strong></a><br>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/download/v1.0.0/PenguinRecover_macOS_AppleSilicon_1.0.0.dmg"><strong>Download for Mac, Apple silicon (.dmg)</strong></a>
 </p>
 
 <p align="center">- or -</p>
 
 <p align="center">
-  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest"><strong>Check the latest version</strong></a>
+  <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/latest"><strong>Check the latest version</strong></a>
 </p>
 
 ---
 
-## What is Penguin Recover?
+## What is Penguin Recovery?
 
-Penguin Recover is a free desktop tool that finds files you deleted by mistake and saves them back to your computer. It reads your disk directly, shows you what it found, lets you preview images and text files, and recovers the ones you choose with their original folder names.
+Penguin Recovery is a free desktop tool that finds files you deleted by mistake and saves them back to your computer. It reads your disk directly, shows you what it found, lets you preview images and text files, and recovers the ones you choose with their original folder names.
 
 It is made by [Bluewind Solution Co., Ltd.](https://www.bluewindsolution.com) and is free for anyone to use.
 
 ## Downloads
 
-Use the links at the top, or the [Releases page](https://github.com/bluewind-solution/PENGUIN_RECOVER_PROD/releases/latest).
+Use the links at the top, or the [Releases page](https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/latest).
 
 | Your computer | File |
 |---|---|
-| **Windows** 10 or 11, 64-bit | `PenguinRecover_Setup_1.0.0.exe` |
+| **Windows** 10 or 11, 64-bit | `PenguinRecovery_Setup_1.0.0.exe` |
 | **Mac, Apple silicon** (M1 and newer) | `PenguinRecover_macOS_AppleSilicon_1.0.0.dmg` |
 | **Mac, Intel** | `PenguinRecover_macOS_Intel_1.0.0.dmg` |
 
@@ -44,9 +44,9 @@ Not sure which Mac you have? Click the Apple menu, then **About This Mac**. "Chi
 
 ## Install on Windows
 
-1. Download `PenguinRecover_Setup_1.0.0.exe` and run it.
-2. Follow the setup. Penguin Recover is installed to `C:\Program Files\Penguin Recover`, and shortcuts are added to the Start Menu and the Desktop.
-3. To remove it later, open **Settings > Apps > Installed apps**, find Penguin Recover and choose **Uninstall**.
+1. Download `PenguinRecovery_Setup_1.0.0.exe` and run it.
+2. Follow the setup. Penguin Recovery is installed to `C:\Program Files\Penguin Recovery`, and shortcuts are added to the Start Menu and the Desktop.
+3. To remove it later, open **Settings > Apps > Installed apps**, find Penguin Recovery and choose **Uninstall**.
 
 **No extra software is needed.** The setup already includes the .NET 10 runtime, so there is nothing else to install.
 
@@ -57,9 +57,9 @@ Not sure which Mac you have? Click the Apple menu, then **About This Mac**. "Chi
 No extra software is needed. The Mac versions already include everything they need. Requires macOS 13 Ventura or newer.
 
 1. Download the `.dmg` for your Mac and double-click it to open it.
-2. Drag **Penguin Recover** into the **Applications** folder.
+2. Drag **Penguin Recovery** into the **Applications** folder.
 3. **First start:** the app is not notarized by Apple yet, so macOS blocks a normal double-click. Right-click (or Control-click) the app, choose **Open**, then click **Open** again in the window that appears. You only need to do this once.
-4. On macOS 15 (Sequoia) and newer, the **Open** button may not appear. In that case, try to open the app once, then go to **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to Penguin Recover and confirm.
+4. On macOS 15 (Sequoia) and newer, the **Open** button may not appear. In that case, try to open the app once, then go to **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to Penguin Recovery and confirm.
 5. To remove it later, drag the app from Applications to the Trash.
 
 ### Permissions on Mac
@@ -67,11 +67,11 @@ No extra software is needed. The Mac versions already include everything they ne
 Reading a disk directly needs administrator permission on a Mac.
 
 1. Click **Restart as administrator** in the app and enter your Mac password when asked.
-2. If macOS still blocks the disk, open **System Settings > Privacy & Security > Full Disk Access**, switch on Penguin Recover, then restart the app.
+2. If macOS still blocks the disk, open **System Settings > Privacy & Security > Full Disk Access**, switch on Penguin Recovery, then restart the app.
 3. You can also start the app from Terminal with `sudo`:
 
 ```bash
-sudo "/Applications/Penguin Recover.app/Contents/MacOS/PENGUIN_RECOVER_OSX"
+sudo "/Applications/Penguin Recovery.app/Contents/MacOS/PENGUIN_RECOVER_OSX"
 ```
 
 Trash mode works without administrator permission.
@@ -115,11 +115,11 @@ Each file shows a recovery chance, based on how much of the file's space is stil
 
 ## Administrator permission
 
-Penguin Recover starts with normal user rights, so it always opens. Reading a disk directly needs administrator permission. Without it, a banner appears and explains what to do, with a **Restart as administrator** button. On Windows the system asks you to confirm. On Mac you enter your password (see [Permissions on Mac](#permissions-on-mac)). Recycle Bin and Trash modes work without administrator permission.
+Penguin Recovery starts with normal user rights, so it always opens. Reading a disk directly needs administrator permission. Without it, a banner appears and explains what to do, with a **Restart as administrator** button. On Windows the system asks you to confirm. On Mac you enter your password (see [Permissions on Mac](#permissions-on-mac)). Recycle Bin and Trash modes work without administrator permission.
 
 ## Is it safe?
 
-- **Read-only.** Penguin Recover only reads from the source disk. It never writes to it, repairs it or formats it.
+- **Read-only.** Penguin Recovery only reads from the source disk. It never writes to it, repairs it or formats it.
 - **Safe saving.** If you pick a destination on the same disk, a warning window explains the risk. You must confirm before it continues, and "Choose another folder" is the default button.
 - **Private.** The app works on your computer. It does not upload your files.
 
@@ -151,7 +151,7 @@ No recovery tool can promise to get every file back.
 
 ## About
 
-Penguin Recover is made by **Bluewind Solution Co., Ltd.** Software engineering and IT consulting in Thailand since 2012.
+Penguin Recovery is made by **Bluewind Solution Co., Ltd.** Software engineering and IT consulting in Thailand since 2012.
 *We are the wind beneath your wings.*
 
 Website: [www.bluewindsolution.com](https://www.bluewindsolution.com)
@@ -160,4 +160,4 @@ Website: [www.bluewindsolution.com](https://www.bluewindsolution.com)
 
 Copyright © 2026 Bluewind Solution Co., Ltd. All rights reserved.
 
-Penguin Recover is free to use. It is provided "as is", without warranty of any kind. Data recovery can never be guaranteed, so always keep backups of important files.
+Penguin Recovery is free to use. It is provided "as is", without warranty of any kind. Data recovery can never be guaranteed, so always keep backups of important files.
