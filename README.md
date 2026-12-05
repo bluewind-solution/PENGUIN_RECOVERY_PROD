@@ -20,6 +20,10 @@
   <a href="https://github.com/bluewind-solution/PENGUIN_RECOVERY_PROD/releases/latest"><strong>Check the latest version</strong></a>
 </p>
 
+<p align="center">
+  <img src="app-screenshot.png" alt="Penguin Recovery main window showing found files and a preview" width="820">
+</p>
+
 ---
 
 ## What is Penguin Recovery?
